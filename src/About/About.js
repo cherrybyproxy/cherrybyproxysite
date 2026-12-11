@@ -86,7 +86,7 @@ export default function About() {
               <a href="https://www.linkedin.com/in/leah06/" target="_blank" rel="noopener noreferrer">[LINKEDIN]</a>
               <a href="mailto:leah960319@gmail.com">[EMAIL]</a>
             </div>
-            <p className={styles.text3}>♬ˎˊ˗ Title Fight - Anaconda Sniper</p>
+            <p className={styles.text3}>♬ˎˊ˗ Title Fight - Loud and Clear</p>
           </div>
           <img className={styles.profile} src={Profile} alt="Profile"></img>
         </div>
