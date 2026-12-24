@@ -16,15 +16,29 @@ export default function Experience() {
 
                     <div className={styles.projectContainer}>
                         <div className={styles.projectImg}>
+                            <img src={null} alt="null"></img>
+                        </div>
+                        <div className={styles.projectCaption}>
+                            <h2>TMMC</h2>
+                            <div className={styles.dtContainer}>
+                                <h3>Systems Engineer Intern</h3>
+                                <h4>Sep 2026 - Dec 2026</h4>
+                            </div>
+                            <p>Implemented an ML training orchestration pipeline integrating PatchCore and YOLOv4 with shared attempt lifecycles, ordered fallbacks, and threshold-based acceptance gating. Engineered async worker communication over RabbitMQ and MQTT with retries, timeouts, and cancellation propagation, persisting run status and immutable dataset snapshots in PostgreSQL. Automated MQTT syncing of hyperparameters and checkpoints for reproducible runs and inference, and curated and augmented 800+ manufacturing images for a stateful part-clearance CV system.</p>
+                        </div>
+                    </div>
+
+                    <div className={styles.projectContainer}>
+                        <div className={styles.projectImg}>
                             <img src={Versaterm} alt="Versaterm"></img>
                         </div>
                         <div className={styles.projectCaption}>
                             <h2>Versaterm</h2>
                             <div className={styles.dtContainer}>
-                                <h3>Fullstack Developer</h3>
+                                <h3>Fullstack Developer Intern</h3>
                                 <h4>Jan 2026 - Apr 2026</h4>
                             </div>
-                            <p>Developed and shipped features across the full stack for enterprise public safety platforms used by 950+ agencies worldwide, working in Java, Spring Boot, and Vue.js. Designed and integrated an Authorized Representatives system with multi-layered access control, including 2FA, JWT authentication, tiered read-only permissions, and contact-based identity recovery. Also built a Case Notes module with rich text editing, privacy controls, and multi-format export, and delivered 10+ additional enhancements spanning database migrations, dynamic report querying, state management, and media streaming.</p>
+                            <p>Developed and shipped full-stack features for enterprise public safety platforms (950+ agencies worldwide) in Java, Spring Boot, and Vue.js. Designed an Authorized Representatives system with multi-layered access control, 2FA, JWT authentication, tiered read-only permissions, and contact-based identity recovery. Built a Case Notes module with rich text editing, privacy controls, and multi-format export, plus 10+ enhancements across DB migrations, dynamic reporting, state management, and media streaming.</p>
                         </div>
                     </div>
 
@@ -33,9 +47,9 @@ export default function Experience() {
                             <img src={CIBC} alt="CIBC"></img>
                         </div>
                         <div className={styles.projectCaption}>
-                            <h2>Canadian Imperial Bank of Commerce</h2>
+                            <h2>CIBC</h2>
                             <div className={styles.dtContainer}>
-                                <h3>App / Software Developer</h3>
+                                <h3>App / Software Developer Intern</h3>
                                 <h4>May 2025 - Aug 2025</h4>
                             </div>
                             <p>Worked on maintaining and improving a Dynamic Currency Conversion (DCC) system for ATM transactions. Diagnosed and resolved software issues by analyzing SQL queries, XML files, and Lusis Payments TANGO logs to ensure reliable processing. Customized and configured client setups on Linux, and contributed to team efficiency by documenting updates, presenting defect analyses, and supporting production with clear solutions.</p>
