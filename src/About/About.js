@@ -79,7 +79,7 @@ export default function About() {
         </p>
         <div className={styles.bioContainer}>
           <div className={styles.textContainer}>
-            <p className={styles.text}>I'm a (rising) 3A Software Engineering student at the University of Waterloo.</p>
+            <p className={styles.text}>I'm a 3A Software Engineering student at the University of Waterloo.</p>
             <p className={styles.text}>Let's connect!</p>
             <div className={styles.linkContainer}>
               <a href="https://github.com/cherrybyproxy" target="_blank" rel="noopener noreferrer">[GITHUB]</a>
