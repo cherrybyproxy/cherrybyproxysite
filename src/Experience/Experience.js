@@ -49,7 +49,7 @@ export default function Experience() {
                         <div className={styles.projectCaption}>
                             <h2>CIBC</h2>
                             <div className={styles.dtContainer}>
-                                <h3>App / Software Developer Intern</h3>
+                                <h3>Software Developer Intern</h3>
                                 <h4>May 2025 - Aug 2025</h4>
                             </div>
                             <p>Worked on maintaining and improving a Dynamic Currency Conversion (DCC) system for ATM transactions. Diagnosed and resolved software issues by analyzing SQL queries, XML files, and Lusis Payments TANGO logs to ensure reliable processing. Customized and configured client setups on Linux, and contributed to team efficiency by documenting updates, presenting defect analyses, and supporting production with clear solutions.</p>
