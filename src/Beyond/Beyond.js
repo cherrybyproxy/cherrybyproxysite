@@ -57,7 +57,7 @@ export default function Beyond() {
                             </div>
                             <div className={styles.projectCaption}>
                                 <h2>Athletics</h2>
-                                <p>I'm a gym rat! I enjoy playing volleyball and tennis, and I've also recently picked up bouldering.</p>
+                                <p>I like playing volleyball, bouldering, and acro yoga. Always looking for more gym buddies!</p>
                             </div>
                         </div>
 
@@ -67,7 +67,7 @@ export default function Beyond() {
                             </div>
                             <div className={styles.projectCaption}>
                                 <h2>Crochet</h2>
-                                <p>I make anything from plushies to tiered skirts. WIP: 1 big rat for a cool person.</p>
+                                <p>I make anything from huge rat plushies to tiered skirts. WIP: cat hat? Cat in the Hat?</p>
                             </div>
                         </div>
 
@@ -90,7 +90,7 @@ export default function Beyond() {
                             </div>
                             <div className={styles.projectCaption}>
                                 <h2>Baking</h2>
-                                <p>I can't cook...</p>
+                                <p>I can cook too (sort of).</p>
                             </div>
                         </div>
 
@@ -100,7 +100,7 @@ export default function Beyond() {
                             </div>
                             <div className={styles.projectCaption}>
                                 <h2>CAD</h2>
-                                <p>I am a Fusion360 fan. Trying to learn how to use KiCAD.</p>
+                                <p>I am a Fusion360 and Blender fan. Trying to learn how to use KiCAD.</p>
                             </div>
                         </div>
 
