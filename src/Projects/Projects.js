@@ -7,6 +7,7 @@ import MMC from './MathClubImage.webp'
 import BIC from './BICImage.webp'
 import LaTalk from './LaTalkImage.webp'
 import PocketPhysio from './PocketPhysioImage.webp'
+import QuestJR from './QuestJRImage.webp'
 
 export default function Projects() {
     return (
@@ -24,10 +25,25 @@ export default function Projects() {
                             <h2>Pocket Physio</h2>
                             <div className={styles.dtContainer}>
                                 <h3>TypeScript, React, MediaPipe, NestJS, PostgreSQL</h3>
-                                <h4>Dec 2026</h4>
+                                <h4>Aug 2026</h4>
                             </div>
                             <p>Pocket Physio is a web-based physical therapy platform that tracks joint angles and exercise biomechanics entirely in the browser. Powered by client-side MediaPipe pose estimation, it measures real-time range of motion, rep counts, and trunk lean to provide color-coded clinical feedback during rehabilitation. It logs session history and adherence metrics. I am currently hardening edge-case tracking with OpenCV optical flow to handle self-occlusions during floor exercises.</p>
                             <a href="https://github.com/cherrybyproxy/pocket-physio" target="_blank" rel="noreferrer">GitHub</a>
+                        </div>
+                    </div>
+
+                    <div className={styles.projectContainer}>
+                        <div className={styles.projectImg}>
+                            <img src={QuestJR} alt="QuestJR"></img>
+                        </div>
+                        <div className={styles.projectCaption}>
+                            <h2>Quest JR</h2>
+                            <div className={styles.dtContainer}>
+                                <h3>Java, Spring Boot, Vue.js, Vuex, SQL Server, Liquibase, HTML/CSS</h3>
+                                <h4>Jan 2026</h4>
+                            </div>
+                            <p>Quest JR is a full-stack academic management web app built with a Spring Boot REST API and Vue 3 frontend. It manages students, courses, programs, professors, and enrollments using SQL Server and Liquibase schema versioning. The platform calculates GPAs, course averages, and fail counts in real time, rendering interactive grade visualizations via Chart.js. It streamlines academic administration with search filtering, modal detail views, and Vuex state management.</p>
+                            <a href="https://github.com/cherrybyproxy/student-course-management" target="_blank" rel="noreferrer">GitHub</a>
                         </div>
                     </div>
 
