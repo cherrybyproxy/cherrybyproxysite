@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 
 import CIBC from './CIBCImage.webp'
 import FRC from './FRCDriveTeamImage.webp'
+import TMMC from './TMMCImage.webp'
 import TSP from './TSPImage.webp'
 import Versaterm from './Versaterm Logo.webp'
 
@@ -16,7 +17,7 @@ export default function Experience() {
 
                     <div className={styles.projectContainer}>
                         <div className={styles.projectImg}>
-                            <img src={null} alt="null"></img>
+                            <img src={TMMC} alt="TMMC"></img>
                         </div>
                         <div className={styles.projectCaption}>
                             <h2>TMMC</h2>
